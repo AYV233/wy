@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="婺源篁岭文旅网站后台管理系统，用于维护景点内容、首页推荐、图片图集与宣传视频。" />
+    <title>后台管理系统 | 婺源篁岭</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body class="admin-page">
+    <div class="scroll-progress" data-scroll-progress aria-hidden="true"></div>
+    <header class="site-header scrolled" data-header>
+      <a class="brand" href="./index.html" aria-label="返回婺源篁岭首页">
+        <span class="brand-mark">篁</span>
+        <span>
+          <strong>婺源篁岭</strong>
+          <small>Admin Console</small>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" data-nav-toggle aria-label="打开导航" aria-expanded="false">
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="site-nav" data-nav>
+        <a href="./index.html#home">前台首页</a>
+        <a href="./index.html#spots">景点推荐</a>
+        <a href="./detail.html?id=huangling-village">详情示例</a>
+        <a href="./index.html#contact">联系方式</a>
+      </nav>
+    </header>
+
+    <main class="admin-main">
+      <section class="admin-hero">
+        <div>
+          <p class="eyebrow">后台管理系统</p>
+          <h1>篁岭内容维护</h1>
+          <p>集中管理景点资料、高清图片、宣传视频与首页推荐，让前台展示始终保持婺源篁岭的山水气质。</p>
+        </div>
+        <div class="admin-stats" aria-label="内容统计">
+          <article>
+            <span data-total-count>0</span>
+            <small>景点内容</small>
+          </article>
+          <article>
+            <span data-featured-count>0</span>
+            <small>首页推荐</small>
+          </article>
+          <article>
+            <span data-category-count>0</span>
+            <small>内容分类</small>
+          </article>
+        </div>
+      </section>
+
+      <section class="admin-section">
+        <div class="section-heading">
+          <p class="eyebrow">Scenic Content</p>
+          <h2>景点内容管理</h2>
+        </div>
+
+        <div class="admin-layout">
+          <form class="admin-form" data-admin-form>
+            <input type="hidden" name="id" />
+            <div class="form-grid two">
+              <label>
+                景点名称
+                <input name="title" required placeholder="如：篁岭晒秋" />
+              </label>
+              <label>
+                内容分类
+                <select name="category">
+                  <option>古村天街</option>
+                  <option>梯田花海</option>
+                  <option>晒秋民俗</option>
+                  <option>夜游山居</option>
+                </select>
+              </label>
+            </div>
+
+            <label>
+              宣传短句
+              <input name="subtitle" required placeholder="如：崖上人家，晒秋成画" />
+            </label>
+
+            <label>
+              详情标题
+              <input name="heading" placeholder="用于详情页正文标题" />
+            </label>
+
+            <label>
+              封面图片 URL
+              <input name="image" required placeholder="粘贴篁岭风景图片 URL" />
+            </label>
+
+            <label>
+              图集图片 URL
+              <textarea name="gallery" placeholder="每行一张图片 URL，用于详情页高清图集"></textarea>
+            </label>
+
+            <label>
+              景点介绍
+              <textarea name="description" required placeholder="输入景点自然特色、文化背景与游览感受"></textarea>
+            </label>
+
+            <label>
+              风物故事
+              <textarea name="story" placeholder="用于详情页的扩展介绍"></textarea>
+            </label>
+
+            <div class="form-grid two">
+              <label>
+                推荐季节
+                <input name="season" placeholder="如：3 月中旬至 4 月上旬" />
+              </label>
+              <label>
+                游览时长
+                <input name="duration" placeholder="如：约 2 小时" />
+              </label>
+            </div>
+
+            <label>
+              建议路线
+              <input name="route" placeholder="如：索道上站 - 天街 - 晒秋平台" />
+            </label>
+
+            <label>
+              游览建议
+              <input name="tips" placeholder="如：上午光线通透，适合拍摄全景" />
+            </label>
+
+            <label>
+              景点亮点
+              <input name="highlights" placeholder="用中文逗号分隔，如：天街慢行，山谷观景" />
+            </label>
+
+            <label>
+              地图地址
+              <input name="address" placeholder="江西省上饶市婺源县江湾镇篁岭景区" />
+            </label>
+
+            <div class="form-grid two">
+              <label>
+                纬度
+                <input name="lat" inputmode="decimal" placeholder="29.325" />
+              </label>
+              <label>
+                经度
+                <input name="lng" inputmode="decimal" placeholder="118.111" />
+              </label>
+            </div>
+
+            <label class="check-row">
+              <input name="featured" type="checkbox" />
+              设为首页主推
+            </label>
+
+            <div class="admin-actions">
+              <button class="primary-btn" type="submit" data-submit-label>新增景点</button>
+              <button class="ghost-admin-btn" type="button" data-clear-form>清空表单</button>
+            </div>
+          </form>
+
+          <div class="admin-list">
+            <div class="admin-list-head">
+              <h3>内容列表</h3>
+              <button class="text-link" type="button" data-reset>恢复篁岭示例</button>
+            </div>
+            <div class="admin-filter-row">
+              <select data-admin-filter aria-label="按分类筛选">
+                <option>全部</option>
+                <option>古村天街</option>
+                <option>梯田花海</option>
+                <option>晒秋民俗</option>
+                <option>夜游山居</option>
+              </select>
+            </div>
+            <div data-admin-list></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="admin-section media-admin-section">
+        <div class="section-heading">
+          <p class="eyebrow">Media Settings</p>
+          <h2>宣传视频管理</h2>
+        </div>
+
+        <div class="admin-layout media-layout">
+          <form class="admin-form" data-media-form>
+            <label>
+              视频标题
+              <input name="filmTitle" required />
+            </label>
+            <label>
+              视频说明
+              <textarea name="filmCopy" required></textarea>
+            </label>
+            <label>
+              视频封面 URL
+              <input name="videoPoster" required />
+            </label>
+            <label>
+              MP4 视频 URL
+              <input name="videoSrc" required />
+            </label>
+            <div class="admin-actions">
+              <button class="primary-btn" type="submit">保存视频设置</button>
+              <button class="ghost-admin-btn" type="button" data-reset-media>恢复默认视频</button>
+            </div>
+          </form>
+
+          <div class="admin-list media-preview">
+            <div class="admin-list-head">
+              <h3>视频预览</h3>
+            </div>
+            <video class="film-player" controls preload="metadata" data-media-preview>
+              <source data-media-preview-source type="video/mp4" />
+              您的浏览器暂不支持视频播放。
+            </video>
+            <p data-media-preview-copy></p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="contact">
+      <div class="footer-main">
+        <section class="footer-brand">
+          <div class="footer-brand-lockup">
+            <span class="brand-mark">篁</span>
+            <span>
+              <strong>婺源篁岭</strong>
+              <small>崖上古村 · 内容维护</small>
+            </span>
+          </div>
+          <p>后台数据保存在当前浏览器 localStorage，可用于静态原型展示与内容维护演示。</p>
+        </section>
+
+        <nav class="footer-links" aria-label="页脚快速导航">
+          <h3>快速导航</h3>
+          <a href="./index.html#home">前台首页</a>
+          <a href="./index.html#spots">景点推荐</a>
+          <a href="./index.html#culture">山居文化</a>
+          <a href="./detail.html?id=huangling-village">详情示例</a>
+        </nav>
+
+        <address class="footer-contact">
+          <h3>联系我们</h3>
+          <span>江西省上饶市婺源县江湾镇篁岭景区</span>
+          <span>admin@wuyuan-huangling.example</span>
+        </address>
+
+        <div class="footer-cta">
+          <a class="footer-cta-btn" href="./index.html">返回前台展示</a>
+          <p>维护后的景点内容、图集与视频设置会同步影响前台页面展示。</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 婺源篁岭文旅展示原型 · 版权所有</p>
+        <div>
+          <a href="./index.html#home">网站首页</a>
+          <a href="./index.html#spots">网站地图</a>
+          <a href="./admin.html">内容维护</a>
+        </div>
+      </div>
+
+      <div class="footer-source">
+        <h3>内容来源声明</h3>
+        <div class="source-grid">
+          <p>
+            图片与视频素材来源：
+            <a href="https://www.wyhl.cc/" target="_blank" rel="noreferrer">婺源篁岭景区官网</a>
+            公开展示素材。
+          </p>
+          <p>文字内容参考来源：婺源篁岭景区介绍资料与本项目文旅展示需求整理。</p>
+          <p>地图展示来源：OpenStreetMap 嵌入地图与高德地图导航链接。</p>
+          <p>本网站为文旅展示原型，素材仅用于页面效果演示；正式上线前需完成版权授权与素材复核。</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="./data.js"></script>
+    <script src="./admin.js"></script>
+  </body>
+</html>

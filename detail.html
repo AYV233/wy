@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="婺源篁岭风物详情页，查看景观介绍、推荐季节、游览路线、高清图集与地图位置。" />
+    <title>篁岭风物详情 | 婺源篁岭</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="scroll-progress" data-scroll-progress aria-hidden="true"></div>
+    <header class="site-header scrolled" data-header>
+      <a class="brand" href="./index.html" aria-label="返回婺源篁岭首页">
+        <span class="brand-mark">篁</span>
+        <span>
+          <strong>婺源篁岭</strong>
+          <small>Wuyuan Huangling</small>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" data-nav-toggle aria-label="打开导航" aria-expanded="false">
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="site-nav" data-nav>
+        <a href="./index.html#home">首页</a>
+        <a href="./index.html#spots">篁岭风物</a>
+        <a href="./index.html#culture">山居文化</a>
+        <a href="./index.html#contact">联系方式</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="detail-page-hero" data-detail-hero>
+        <div class="detail-page-copy">
+          <a class="back-link" href="./index.html#spots">返回风物列表</a>
+          <p class="eyebrow" data-detail-category>篁岭风物</p>
+          <h1 data-detail-title>篁岭古村</h1>
+          <p data-detail-subtitle>崖上人家，天街入云</p>
+        </div>
+      </section>
+
+      <section class="detail-page-main">
+        <article class="detail-story reveal">
+          <p class="eyebrow">风物详情</p>
+          <h2 data-detail-heading>沿着天街行走，看见一座长在山脊上的徽派古村</h2>
+          <p data-detail-description></p>
+          <p data-detail-story></p>
+        </article>
+
+        <aside class="detail-facts reveal">
+          <dl class="meta-list detail-meta">
+            <div>
+              <dt>推荐季节</dt>
+              <dd data-detail-season></dd>
+            </div>
+            <div>
+              <dt>游览时长</dt>
+              <dd data-detail-duration></dd>
+            </div>
+            <div>
+              <dt>建议路线</dt>
+              <dd data-detail-route></dd>
+            </div>
+          </dl>
+          <div class="highlight-list" data-highlights></div>
+        </aside>
+      </section>
+
+      <section class="section compact">
+        <div class="section-heading reveal">
+          <p class="eyebrow">高清图集</p>
+          <h2 data-gallery-title>篁岭影像</h2>
+        </div>
+        <div class="gallery" data-gallery></div>
+      </section>
+
+      <section class="film-section detail-film">
+        <div class="film-copy reveal">
+          <p class="eyebrow">宣传视频</p>
+          <h2 data-film-title>崖上古村 百花报春</h2>
+          <p data-film-copy>从视频进入篁岭的春日现场，看梯田、古村与山居气息如何在镜头中展开。</p>
+        </div>
+        <video
+          class="film-player reveal"
+          controls
+          preload="metadata"
+          data-film-player
+          poster="https://www.wyhl.cc/mediaLibrary/imageLibrary/images/20230815/20230815022219_23040.jpg"
+        >
+          <source data-film-source src="https://www.wyhl.cc/mediaLibrary/fileLibrary/20230817/20230817082907_50344.mp4" type="video/mp4" />
+          您的浏览器暂不支持视频播放。
+        </video>
+      </section>
+
+      <section class="detail-map-band">
+        <div class="route-panel reveal">
+          <p class="eyebrow">地图位置</p>
+          <h2 data-map-title>篁岭景区</h2>
+          <p data-map-address></p>
+          <p class="detail-tip" data-detail-tips></p>
+          <iframe title="景点地图" data-map-frame loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          <a class="text-link" data-map-link target="_blank" rel="noreferrer">打开地图导航</a>
+        </div>
+      </section>
+    </main>
+
+    <div class="lightbox" data-lightbox aria-hidden="true">
+      <button type="button" data-close-lightbox aria-label="关闭大图">×</button>
+      <img alt="" data-lightbox-img />
+    </div>
+
+    <footer class="site-footer" id="contact">
+      <div class="footer-main">
+        <section class="footer-brand">
+          <div class="footer-brand-lockup">
+            <span class="brand-mark">篁</span>
+            <span>
+              <strong>婺源篁岭</strong>
+              <small>崖上古村 · 晒秋人家</small>
+            </span>
+          </div>
+          <p>以梯田花海、晒秋民俗、天街夜色与徽派山居，呈现婺源篁岭的四季文旅气质。</p>
+        </section>
+
+        <nav class="footer-links" aria-label="页脚快速导航">
+          <h3>快速导航</h3>
+          <a href="./index.html#spots">篁岭风物</a>
+          <a href="./index.html#culture">山居文化</a>
+          <a href="./index.html#film">宣传视频</a>
+          <a href="./admin.html">后台管理</a>
+        </nav>
+
+        <address class="footer-contact">
+          <h3>联系我们</h3>
+          <span>江西省上饶市婺源县江湾镇篁岭景区</span>
+          <span>contact@wuyuan-huangling.example</span>
+        </address>
+
+        <div class="footer-cta">
+          <a class="footer-cta-btn" href="./index.html#spots">查看景点详情</a>
+          <p>欢迎提前了解篁岭风物，规划一段山水与烟火相逢的旅程。</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 婺源篁岭文旅展示原型 · 版权所有</p>
+        <div>
+          <a href="./index.html#home">网站首页</a>
+          <a href="./index.html#spots">网站地图</a>
+          <a href="./admin.html">内容维护</a>
+        </div>
+      </div>
+
+      <div class="footer-source">
+        <h3>内容来源声明</h3>
+        <div class="source-grid">
+          <p>
+            图片与视频素材来源：
+            <a href="https://www.wyhl.cc/" target="_blank" rel="noreferrer">婺源篁岭景区官网</a>
+            公开展示素材。
+          </p>
+          <p>文字内容参考来源：婺源篁岭景区介绍资料与本项目文旅展示需求整理。</p>
+          <p>地图展示来源：OpenStreetMap 嵌入地图与高德地图导航链接。</p>
+          <p>本网站为文旅展示原型，素材仅用于页面效果演示；正式上线前需完成版权授权与素材复核。</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="./data.js"></script>
+    <script src="./detail.js"></script>
+  </body>
+</html>
