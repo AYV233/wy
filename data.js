@@ -1,4 +1,4 @@
-const DATA_VERSION = "huangling-detail-gallery-matched-20260604";
+const DATA_VERSION = "huangling-hero-textless-20260611";
 const WYHL_IMAGE_BASE = "https://www.wyhl.cc/mediaLibrary/imageLibrary/images";
 const WYHL_ARTICLE_IMAGE_BASE = "https://www.wyhl.cc/mediaLibrary/imageLibrary/image";
 
@@ -50,7 +50,7 @@ const defaultSpots = [
     featured: true,
     address: "江西省上饶市婺源县江湾镇篁岭景区",
     coords: [29.325, 118.111],
-    image: officialImages.tiangjieAerial,
+    image: officialImages.tiangjieValley,
     gallery: [officialImages.tiangjieRoof, officialImages.tiangjieVillageWide, officialImages.heroVillage, officialImages.oldStreet],
     description:
       "篁岭古村依山而建，白墙黛瓦顺着山势层层抬升。天街串联屋檐、石阶、观景平台与山谷远景，让游客在行走中不断切换村落、梯田与云雾视角。",
@@ -71,7 +71,7 @@ const defaultSpots = [
     featured: true,
     address: "江西省上饶市婺源县江湾镇篁岭景区",
     coords: [29.325, 118.111],
-    image: officialImages.flowerSea,
+    image: officialImages.springField,
     gallery: [officialImages.springField, officialImages.skyView, officialImages.terrace, officialImages.heroTerrace],
     description:
       "春季的篁岭以梯田花海最具辨识度。明黄花田沿山谷铺开，徽派民居点缀其间，远山与云雾让整个景区呈现出开阔、明亮而富有层次的春日气息。",
@@ -92,7 +92,7 @@ const defaultSpots = [
     featured: true,
     address: "江西省上饶市婺源县江湾镇篁岭景区",
     coords: [29.325, 118.111],
-    image: officialImages.heroAutumn,
+    image: officialImages.autumn,
     gallery: [officialImages.autumn, officialImages.autumnRoofs, officialImages.autumnVillage, officialImages.heroAutumn],
     description:
       "晒秋是篁岭最鲜明的文化符号。辣椒、玉米、南瓜等作物铺在圆形晒匾里，与徽派民居的黑白灰形成浓烈对比，把山村丰收、日常生活与东方审美凝成一幅画。",
