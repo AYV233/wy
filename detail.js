@@ -1,5 +1,4 @@
 const spots = loadSpots();
-const siteSettings = loadSiteSettings();
 const params = new URLSearchParams(window.location.search);
 const requestedId = params.get("id");
 const spot = spots.find((item) => item.id === requestedId) || spots[0];
@@ -20,10 +19,6 @@ const elements = {
   detailDuration: document.querySelector("[data-detail-duration]"),
   detailRoute: document.querySelector("[data-detail-route]"),
   detailTips: document.querySelector("[data-detail-tips]"),
-  filmTitle: document.querySelector("[data-film-title]"),
-  filmCopy: document.querySelector("[data-film-copy]"),
-  filmPlayer: document.querySelector("[data-film-player]"),
-  filmSource: document.querySelector("[data-film-source]"),
   galleryTitle: document.querySelector("[data-gallery-title]"),
   gallery: document.querySelector("[data-gallery]"),
   highlights: document.querySelector("[data-highlights]"),
@@ -74,14 +69,6 @@ function renderDetail() {
   elements.mapAddress.textContent = spot.address || "江西省上饶市婺源县江湾镇篁岭景区";
   elements.mapFrame.src = `https://www.openstreetmap.org/export/embed.html?bbox=${lng - 0.045}%2C${lat - 0.03}%2C${lng + 0.045}%2C${lat + 0.03}&layer=mapnik&marker=${lat}%2C${lng}`;
   elements.mapLink.href = `https://uri.amap.com/marker?position=${lng},${lat}&name=${encodeURIComponent(spot.title)}`;
-}
-
-function renderFilm() {
-  elements.filmTitle.textContent = siteSettings.filmTitle;
-  elements.filmCopy.textContent = siteSettings.filmCopy;
-  elements.filmPlayer.poster = siteSettings.videoPoster || fallbackImage;
-  elements.filmSource.src = siteSettings.videoSrc;
-  elements.filmPlayer.load();
 }
 
 function openLightbox(src, alt) {
@@ -153,6 +140,5 @@ window.addEventListener("keydown", (event) => {
 });
 
 renderDetail();
-renderFilm();
 observeReveals();
 updateScrollMotion();
