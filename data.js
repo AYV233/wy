@@ -1,4 +1,4 @@
-const DATA_VERSION = "huangling-hero-textless-20260611";
+const DATA_VERSION = "huangling-image-match-20260617";
 const WYHL_IMAGE_BASE = "https://www.wyhl.cc/mediaLibrary/imageLibrary/images";
 const WYHL_ARTICLE_IMAGE_BASE = "https://www.wyhl.cc/mediaLibrary/imageLibrary/image";
 
@@ -15,6 +15,11 @@ const officialImages = {
   autumn: `${WYHL_IMAGE_BASE}/20230815/20230815020719_13674.jpg`,
   terrace: `${WYHL_IMAGE_BASE}/20230815/20230815022555_59855.jpg`,
   cloud: `${WYHL_IMAGE_BASE}/20230812/20230812072817_69433.jpg`,
+  huiFacade: `${WYHL_IMAGE_BASE}/20230814/20230814062754_46567.jpg`,
+  oldGate: `${WYHL_IMAGE_BASE}/20230814/20230814063328_19047.jpg`,
+  autumnCourtyard: `${WYHL_IMAGE_BASE}/20230816/20230816070017_72984.jpg`,
+  autumnSunset: `${WYHL_IMAGE_BASE}/20241004/20241004005202_78491.jpg`,
+  nightVillagePure: `${WYHL_IMAGE_BASE}/20250816/20250816090634_52091.jpg`,
   tiangjieAerial: `${WYHL_ARTICLE_IMAGE_BASE}/20240829/20240829074524_45007.jpg`,
   tiangjieRoof: `${WYHL_ARTICLE_IMAGE_BASE}/20240829/20240829074538_11005.jpg`,
   tiangjieVillageWide: `${WYHL_ARTICLE_IMAGE_BASE}/20240829/20240829075037_66181.jpg`,
@@ -50,8 +55,8 @@ const defaultSpots = [
     featured: true,
     address: "江西省上饶市婺源县江湾镇篁岭景区",
     coords: [29.325, 118.111],
-    image: officialImages.tiangjieValley,
-    gallery: [officialImages.tiangjieRoof, officialImages.tiangjieVillageWide, officialImages.heroVillage, officialImages.oldStreet],
+    image: officialImages.tiangjieAerial,
+    gallery: [officialImages.tiangjieRoof, officialImages.tiangjieVillageWide, officialImages.huiFacade, officialImages.oldGate],
     description:
       "篁岭古村依山而建，白墙黛瓦顺着山势层层抬升。天街串联屋檐、石阶、观景平台与山谷远景，让游客在行走中不断切换村落、梯田与云雾视角。",
     story:
@@ -72,7 +77,7 @@ const defaultSpots = [
     address: "江西省上饶市婺源县江湾镇篁岭景区",
     coords: [29.325, 118.111],
     image: officialImages.springField,
-    gallery: [officialImages.springField, officialImages.skyView, officialImages.terrace, officialImages.heroTerrace],
+    gallery: [officialImages.springField, officialImages.skyView, officialImages.terrace, officialImages.flowerSea],
     description:
       "春季的篁岭以梯田花海最具辨识度。明黄花田沿山谷铺开，徽派民居点缀其间，远山与云雾让整个景区呈现出开阔、明亮而富有层次的春日气息。",
     story:
@@ -92,8 +97,8 @@ const defaultSpots = [
     featured: true,
     address: "江西省上饶市婺源县江湾镇篁岭景区",
     coords: [29.325, 118.111],
-    image: officialImages.autumn,
-    gallery: [officialImages.autumn, officialImages.autumnRoofs, officialImages.autumnVillage, officialImages.heroAutumn],
+    image: officialImages.autumnSunset,
+    gallery: [officialImages.autumnSunset, officialImages.autumnRoofs, officialImages.autumnCourtyard],
     description:
       "晒秋是篁岭最鲜明的文化符号。辣椒、玉米、南瓜等作物铺在圆形晒匾里，与徽派民居的黑白灰形成浓烈对比，把山村丰收、日常生活与东方审美凝成一幅画。",
     story:
@@ -113,8 +118,8 @@ const defaultSpots = [
     featured: false,
     address: "江西省上饶市婺源县江湾镇篁岭景区",
     coords: [29.325, 118.111],
-    image: officialImages.sunsetNight,
-    gallery: [officialImages.night, officialImages.nightAerial, officialImages.nightVillage, officialImages.starRoof],
+    image: officialImages.nightVillagePure,
+    gallery: [officialImages.nightVillagePure, officialImages.nightAerial, officialImages.tiangjieVillageWide, officialImages.starRoof],
     description:
       "夜色中的篁岭更有烟火气。灯光沿天街、屋檐和山谷展开，白天的徽派村落转为温暖的夜游场景，适合在傍晚之后继续感受山居、街巷与民俗活动。",
     story:
